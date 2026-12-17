@@ -1,0 +1,4 @@
+Policy,Mean_Final_Delta_NTCP_%,Mean_Final_NTCP_%,Mean_Health_Complement_%,Mean_Replans_Used,Probability_Delta_Increased_%
+Q-Learning,30.0,35.0,65.0,0.0336,100.0
+Always Continue,30.0,35.0,65.0,0.0,100.0
+Threshold Policy,30.0,35.0,65.0,3.0,100.0
